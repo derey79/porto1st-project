@@ -59,7 +59,7 @@ export default function ContactSection() {
   };
 
   return (
-    <Section id='' className='text-center'>
+    <Section id='contact' className='text-center'>
       <SectionHeader
         title='Ready to Start? Let’s Talk.'
         description='Tell us what you need, and we’ll get back to you soon.'
